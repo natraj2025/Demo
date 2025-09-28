@@ -1,0 +1,14 @@
+E:\Demo\Test\bin\Debug\net8.0\MenuCartApp.exe
+E:\Demo\Test\bin\Debug\net8.0\MenuCartApp.deps.json
+E:\Demo\Test\bin\Debug\net8.0\MenuCartApp.runtimeconfig.json
+E:\Demo\Test\bin\Debug\net8.0\MenuCartApp.dll
+E:\Demo\Test\bin\Debug\net8.0\MenuCartApp.pdb
+E:\Demo\Test\obj\Debug\net8.0\MenuCartApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\Demo\Test\obj\Debug\net8.0\MenuCartApp.AssemblyInfoInputs.cache
+E:\Demo\Test\obj\Debug\net8.0\MenuCartApp.AssemblyInfo.cs
+E:\Demo\Test\obj\Debug\net8.0\MenuCartApp.csproj.CoreCompileInputs.cache
+E:\Demo\Test\obj\Debug\net8.0\MenuCartApp.dll
+E:\Demo\Test\obj\Debug\net8.0\refint\MenuCartApp.dll
+E:\Demo\Test\obj\Debug\net8.0\MenuCartApp.pdb
+E:\Demo\Test\obj\Debug\net8.0\MenuCartApp.genruntimeconfig.cache
+E:\Demo\Test\obj\Debug\net8.0\ref\MenuCartApp.dll
