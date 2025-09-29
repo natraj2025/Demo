@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MenuCartApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+da78f62bb673d5a48a445951b77696b9bb6b1344")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3e61955da77babea7eae4978747b946627e532da")]
 [assembly: System.Reflection.AssemblyProductAttribute("MenuCartApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MenuCartApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

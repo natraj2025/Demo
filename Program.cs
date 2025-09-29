@@ -187,7 +187,7 @@ namespace MenuCartApp
                 Console.WriteLine("2. Back to main menu");
                 Console.Write("Choose an option (1-2): ");
 
-                string cartChoice = Console.ReadLine();
+                string ?cartChoice = Console.ReadLine();
 
                 if (cartChoice == "1")
                 {
